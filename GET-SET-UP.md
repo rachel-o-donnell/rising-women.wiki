@@ -1,4 +1,5 @@
-Welcome to the rising-women wiki!
+Set up the fork, make a branch and create pull requests
+
 
 CREDITS:
 
@@ -24,7 +25,7 @@ Get started! Make your first PR
 
 ### **1. Project Setup**
 ---
-- Fork the repo. Super simple here, go to [the repo](****, and click on the "Fork" button in the top right of the screen. The window should then refresh, and you should be redirected to your newly created Fork of the project.
+- Fork the repo. Super simple here, go to [the repo](https://github.com/rachel-o-donnell/rising-women), and click on the "Fork" button in the top right of the screen. The window should then refresh, and you should be redirected to your newly created Fork of the project.
 
     🍴 <-- So what is a fork? It's a copy of the original repository. But one that you own. Any changes you make to the project in the fork won't affect the original. To affect the original, continue following the steps below to make a Pull Request! 😉 [Learn more about Forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)
 
@@ -70,7 +71,7 @@ IF USING GITPOD
 
 We are almost there!
 
-- Go to the original repo: *** 
+- Go to the original repo: https://github.com/rachel-o-donnell/rising-women 
 - From here, click on the "Pull requests" tab, located in the top navigational menu of the repository.
 
 
