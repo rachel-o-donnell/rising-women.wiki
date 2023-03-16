@@ -14,6 +14,21 @@ https://github.com/auxfuse/hackathon-git-labs/blob/main/basic.md
 * get the info from Rachel for database and secret key (Cannot add here for security reasons)
 * In terminal add **pip3 install -r requirements.txt** this adds everything from the requirements into your workspace.
 * PIN the repository
+
+SETUP NEXT STEPS (after successfully forking the repository and creating your branch):
+1. create an env.py file at the root directory
+2. check / add that env.py file is listed in the .gitignore file
+3. go to our googlesheets, sheet1 and copy column B, lines 15 to 18 and pasted this code block to your env.py file; save.
+4. the next steps are all done using the terminal (i did pip3 freeze after every install to avoid running into errors):
+    step 1: pip3 freeze > requirements.txt
+    step 2: install Django==3.2.18
+    step 3: pip3 freeze > requirements.txt
+    step 4: pip3 install dj_database_url==0.5.0 psycopg2
+    step 5: pip3 freeze > requirements.txt
+    step 6: pip3 install django-allauth==0.52.0
+    step 7: pip3 freeze > requirements.txt
+5. finally, try python3 manage.py runserver -- you should be able to open a live server locally, ie, Port 8000
+At the moment, we don't have a home app yet, so you'll only see the 404
 ---
 
 
