@@ -10,12 +10,10 @@ https://github.com/auxfuse/hackathon-git-labs/blob/main/basic.md
 **N.B**
 ---
 **1st STEPS FOR OUR PROJECT**
-Create an env.py file in the root 
-get the info from Rachel for database, secret key and cloudinary (Cannot add here for security reasons)
-
-In terminal add **pip3 install -r requirements.txt** this adds everything from the requirements into your workspace.
-
-PIN!
+* Create an env.py file in the root 
+* get the info from Rachel for database and secret key (Cannot add here for security reasons)
+* In terminal add **pip3 install -r requirements.txt** this adds everything from the requirements into your workspace.
+* PIN the repository
 ---
 
 
