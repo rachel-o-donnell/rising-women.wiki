@@ -37,7 +37,7 @@ go to the forked repository and click on the green "Gitpod" Extension button to 
 - Before doing any code, lets open a terminal/command line.
 
 - (IF NOT USING GITPOD) 
-Set the upstream by running this command `git remote add upstream https://github.com/auxfuse/hackathon-git-labs.git`, in your opened terminal/command line.
+Set the upstream by running this command `git remote add upstream https://github.com/rachel-o-donnell/rising-women`, in your opened terminal/command line.
 
     - We can then check to ensure that the remote has been added correctly by running `git remote -v` in the terminal. And you should get this type of response.
     ```
