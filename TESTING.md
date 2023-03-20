@@ -120,10 +120,6 @@ Full testing was conducted using the following physical devices:
 * Desktop
     * HP V27e FHD Monitor (27 inch)
 
-| Feature | Expected Outcome | Testing Performed | Result | Pass/ Fail|
-| :-- | :-- | :-- | :-- | :-- |
-| **MENTOR EXPERTISE CATEGORIZATION** |  |  |  |  |
-| [add-here-the-model-name] | [expected-outcome] | [testing-performed] | [result] | [pass-or-fail]
 
 ## Bugs, Errors and Solutions
 ### Solved Bugs
