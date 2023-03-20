@@ -54,21 +54,22 @@ At the project inception, we installed [PyCodeStyle](https://pycodestyle.pycqa.o
 ### Lighthouse Report
 [Chrome DevTools' Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) was used to test the performance, accessibility, best practices and SEO of the site
 #### Desktop
-| Page | Performance (%) | Accessibility (%) | Best Practices (%) | SEO (%) | If score is below 90% |
-| :-- | :-: | :-: | :-: | :-: | :-- |
-| [add-here-page-name](add-here-link-to-page-validation-screenshot) | [add-here-performance-score] | [add-here-accessibility-score] | [add-here-best-practices-score] | [add-here-seo-score] | [add-here-rationale-if-below-80-percent] |
-#### Mobile
-| Page | Performance (%) | Accessibility (%) | Best Practices (%) | SEO (%) | If score is below 90% |
-| :-- | :-: | :-: | :-: | :-: | :-- |
-| [add-here-page-name](add-here-link-to-page-validation-screenshot) | [add-here-performance-score] | [add-here-accessibility-score] | [add-here-best-practices-score] | [add-here-seo-score] | [add-here-rationale-if-below-80-percent] |
-### WAVE Web Accessibility Evaluation Tool
-[WAVE](https://wave.webaim.org/) was used to ensure that Rising Women's content is also accessible to individuals with disabilities. WAVE can identify many accessibility and Web Content Accessibility Guideline (WCAG) errors, which are then corrected following the results of the initial evaluation.
+### <u>Lighthouse</u>
+|Page | Mobile  | Computer|
+| ------------- | ------------- |------------- |
+| Index | <img src="documentation/index_lighthouse_mobile.png" width="250">| <img src="documentation/index_lighthouse_desktop.png" width="250">
+| Register |<img src="documentation/allauth_register_lighthouse_mobile.png" width="250">| <img src="documentation/allauth_register_lighthouse_desktop.png" width="250">
+| Sign In |<img src="documentation/allauth_login_lighthouse_mobile.png" width="250">| <img src="documentation/allauth_login_lighthouse_desktop.png" width="250">
+| Logout |<img src="documentation/allauth_logout_lighthouse_mobile.png" width="250">| <img src="documentation/allauth_logout_lighthouse_desktop.png" width="250">
+| Add A Post |<img src="markdown/maddapost.png" width="250"> |<img src="markdown/caddapost.png" width="250">
+
 
 In order to fully validate the page, we used the WAVE Chrome extension. This enabled our team to test the pages that require user authentication.
 
 | Page | WAVE This Page Result | Reasons for not fixing the contrast errors, if any |
-| :-- | --- | --- |
-| [add-here-page-name] | [add-here-if-error-or-no-error] |  |
+| Index | <img src="documentation/index_wave.png" width="250">|
+| Index | <img src="documentation/login_wave.png" width="250">|
+| Index | <img src="documentation/logout_wave.png" width="250">|
 
 ### Django Automated Testing
 For the automated testing, the writing and running of these tests used [Django's built in test module](https://docs.djangoproject.com/en/4.1/topics/testing/overview/). For each installed application, we created a folder called tests, added the ```__init__.py``` file and the separate files for testing the views, models and forms.
