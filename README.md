@@ -18,6 +18,7 @@ Meet the Hackathon Team: Brings the user to the About Us page
 
 My account: Open the options for Register and Login
             Register: Opens the form for signUp
+            My Profile: Opens the user profile's page
             Login: Opens the form for signIn
 
 SignOut: Confirmation for this action.
